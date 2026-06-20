@@ -67,7 +67,7 @@ function Cart() {
 
       // 1️⃣ CREATE RAZORPAY ORDER
       const { data } = await axios.post(
-        "http://localhost:5000/api/payment/create-order",
+        "https://cloud-kitchen-api-37qt.onrender.com/api/payment/create-order",
         { amount: totalAmount }
       );
 
@@ -85,7 +85,7 @@ function Cart() {
 
           // 3️⃣ VERIFY PAYMENT
           await axios.post(
-            "http://localhost:5000/api/payment/verify",
+            "https://cloud-kitchen-api-37qt.onrender.com/api/payment/verify",
             {
               ...response,
               userId: user._id,
@@ -108,7 +108,7 @@ function Cart() {
           };
 
           await axios.post(
-            "http://localhost:5000/api/orders",
+            "https://cloud-kitchen-api-37qt.onrender.com/api/orders",
             orderData
           );
 

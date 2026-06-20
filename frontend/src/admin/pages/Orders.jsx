@@ -9,13 +9,13 @@ function Orders() {
   /* FETCH ORDERS */
   const fetchOrders = () => {
     axios
-      .get("http://localhost:5000/api/orders")
+      .get("https://cloud-kitchen-api-37qt.onrender.com/api/orders")
       .then((res) => setOrders(res.data))
       .catch((err) => console.log(err));
   };
   const fetchMenu = () => {
   axios
-    .get("http://localhost:5000/api/menu")
+    .get("https://cloud-kitchen-api-37qt.onrender.com/api/menu")
     .then((res) => setMenu(res.data))
     .catch((err) => console.log(err));
 };
@@ -27,7 +27,7 @@ function Orders() {
 
   /* UPDATE STATUS */
   const updateStatus = async (id, status) => {
-    await axios.put(`http://localhost:5000/api/orders/${id}`, {
+    await axios.put(`https://cloud-kitchen-api-37qt.onrender.com/api/orders/${id}`, {
       status,
     });
 

@@ -26,7 +26,7 @@ function Revenue() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/orders")
+      .get("https://cloud-kitchen-api-37qt.onrender.com/api/orders")
       .then((res) => setOrders(res.data))
       .catch((err) => console.log(err));
   }, []);

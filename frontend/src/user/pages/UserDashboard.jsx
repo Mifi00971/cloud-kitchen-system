@@ -8,7 +8,7 @@ function UserDashboard() {
   useEffect(() => {
     if (!user) return;
 
-    fetch(`http://localhost:5000/api/orders/user/${user._id}`)
+    fetch(`https://cloud-kitchen-api-37qt.onrender.com/api/orders/user/${user._id}`)
       .then((res) => res.json())
       .then((data) => setOrders(data));
   }, []);

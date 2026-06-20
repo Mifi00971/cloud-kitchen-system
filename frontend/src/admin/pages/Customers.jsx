@@ -7,7 +7,7 @@ function Customers() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/orders")
+      .get("https://cloud-kitchen-api-37qt.onrender.com/api/orders")
       .then((res) => {
         const orders = res.data;
 

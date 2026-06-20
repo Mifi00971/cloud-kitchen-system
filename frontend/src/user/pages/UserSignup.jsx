@@ -48,7 +48,7 @@ function UserSignup() {
 
     try {
       const res = await fetch(
-        "http://localhost:5000/api/auth/register",
+        "https://cloud-kitchen-api-37qt.onrender.com/api/auth/register",
         {
           method: "POST",
           headers: {

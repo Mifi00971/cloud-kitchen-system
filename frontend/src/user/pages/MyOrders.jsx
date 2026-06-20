@@ -12,7 +12,7 @@ function MyOrders() {
 
   const fetchMenu = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/menu");
+      const res = await axios.get("https://cloud-kitchen-api-37qt.onrender.com/api/menu");
       setMenu(res.data || []);
     } catch (err) {
       console.log(err);
@@ -25,7 +25,7 @@ function MyOrders() {
       if (!user) return;
 
       const res = await axios.get(
-        `http://localhost:5000/api/orders/user/${user._id}`
+        `https://cloud-kitchen-api-37qt.onrender.com/api/orders/user/${user._id}`
       );
 
       setOrders(res.data);
@@ -39,7 +39,7 @@ function MyOrders() {
       const confirmCancel = window.confirm("Cancel this order?");
       if (!confirmCancel) return;
 
-      await axios.put(`http://localhost:5000/api/orders/${id}`, {
+      await axios.put(`https://cloud-kitchen-api-37qt.onrender.com/api/orders/${id}`, {
         status: "Cancelled",
       });
 
@@ -54,7 +54,7 @@ function MyOrders() {
     if (!user) return;
 
     try {
-      const res = await axios.get("http://localhost:5000/api/menu");
+      const res = await axios.get("https://cloud-kitchen-api-37qt.onrender.com/api/menu");
       const menu = res.data;
 
       const cartItems = order.items.map((item) => {

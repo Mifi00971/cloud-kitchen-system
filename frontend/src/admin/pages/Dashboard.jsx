@@ -31,8 +31,8 @@ function Dashboard() {
   }, []);
 
   const fetchData = async () => {
-    const o = await axios.get("http://localhost:5000/api/orders");
-    const m = await axios.get("http://localhost:5000/api/menu");
+    const o = await axios.get("https://cloud-kitchen-api-37qt.onrender.com/api/orders");
+    const m = await axios.get("https://cloud-kitchen-api-37qt.onrender.com/api/menu");
 
     setOrders(o.data);
     setMenu(m.data);

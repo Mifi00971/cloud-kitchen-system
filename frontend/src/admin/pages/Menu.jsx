@@ -24,7 +24,7 @@ function Menu() {
   }, []);
 
   const fetchMenu = async () => {
-    const res = await axios.get("http://localhost:5000/api/menu");
+    const res = await axios.get("https://cloud-kitchen-api-37qt.onrender.com/api/menu");
     setItems(res.data);
   };
 
@@ -32,12 +32,12 @@ function Menu() {
     const formData = new FormData();
     formData.append("image", file);
 
-    const res = await axios.post("http://localhost:5000/api/upload", formData);
+    const res = await axios.post("https://cloud-kitchen-api-37qt.onrender.com/api/upload", formData);
     return res.data.imageUrl;
   };
 
   const addFood = async () => {
-    await axios.post("http://localhost:5000/api/menu", {
+    await axios.post("https://cloud-kitchen-api-37qt.onrender.com/api/menu", {
       name,
       price,
       category,
@@ -52,7 +52,7 @@ function Menu() {
   };
 
   const deleteFood = async (id) => {
-    await axios.delete(`http://localhost:5000/api/menu/${id}`);
+    await axios.delete(`https://cloud-kitchen-api-37qt.onrender.com/api/menu/${id}`);
     fetchMenu();
   };
 
@@ -65,7 +65,7 @@ function Menu() {
   };
 
   const updateFood = async () => {
-    await axios.put(`http://localhost:5000/api/menu/${editId}`, {
+    await axios.put(`https://cloud-kitchen-api-37qt.onrender.com/api/menu/${editId}`, {
       name: editName,
       price: editPrice,
       category: editCategory,

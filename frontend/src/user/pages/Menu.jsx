@@ -23,7 +23,7 @@ function Menu() {
   }, []);
 
   const fetchMenu = async () => {
-    const res = await axios.get("http://localhost:5000/api/menu");
+    const res = await axios.get("https://cloud-kitchen-api-37qt.onrender.com/api/menu");
     setMenu(res.data || []);
   };
 

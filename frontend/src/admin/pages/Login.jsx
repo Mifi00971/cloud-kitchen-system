@@ -22,7 +22,7 @@ function Login() {
     setError("");
 
     try {
-      const res = await axios.post("http://localhost:5000/api/admin/login", {
+      const res = await axios.post("https://cloud-kitchen-api-37qt.onrender.com/api/admin/login", {
         email,
         password,
       });
