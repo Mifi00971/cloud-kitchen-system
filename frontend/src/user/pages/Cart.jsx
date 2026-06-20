@@ -73,7 +73,7 @@ function Cart() {
 
       // 2️⃣ RAZORPAY OPTIONS
       const options = {
-        key: "rzp_test_T2jMj0suP49N1x",
+        key: "rzp_test_T3Artwuqz39BXv",
         amount: data.amount,
         currency: "INR",
         name: "Cloud Kitchen",
