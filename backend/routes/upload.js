@@ -14,8 +14,10 @@ const storage = multer.diskStorage({
 const upload = multer({ storage });
 
 router.post("/", upload.single("image"), (req, res) => {
+  const imageUrl = `${req.protocol}://${req.get("host")}/uploads/${req.file.filename}`;
+
   res.json({
-    imageUrl: `http://localhost:5000/uploads/${req.file.filename}`,
+    imageUrl,
   });
 });
 
